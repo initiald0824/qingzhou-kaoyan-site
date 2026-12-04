@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>轻舟考研 — 纸质书与平板 PDF 的外挂考研执行工作台</title>
+  <style>
+    :root {
+      --bg: #f4f6f5;
+      --card: #ffffff;
+      --ink: #111b19;
+      --muted: #516460;
+      --primary: #167e74;
+      --hero-start: #124844;
+      --hero-end: #1d756d;
+      --border: rgba(17, 27, 25, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      padding: 28px 18px 64px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, var(--hero-start), var(--hero-end));
+      color: #fff;
+      border-radius: 26px;
+      padding: 40px 32px;
+      box-shadow: 0 16px 36px rgba(18, 72, 68, 0.18);
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 32px; font-weight: 800; margin-bottom: 10px; }
+    .hero p { font-size: 16px; opacity: 0.9; max-width: 620px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .card h2 { font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--primary); }
+    .card p { font-size: 14px; color: var(--muted); }
+    .links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: #fff;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid var(--border);
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="badge">iPhone &amp; iPad 原生 · 纯本地离线 · 不自动续费</div>
+      <h1>轻舟考研</h1>
+      <p>专为纸质教辅与平板 PDF 打造的考研外挂执行工作台：把每日保底任务、历年真题趋势、多轮教辅刷题背诵、公式保护去笔迹错题重做卷、专注配比复盘，收束在一处克制安静的工作台里。</p>
+      <div class="links">
+        <a class="btn" href="./support.html">技术支持与常见问题</a>
+        <a class="btn" href="./privacy.html">隐私政策</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>今日保底与目标线</h2>
+        <p>适配四科制、三单元制（306 西综等）与两科管理类联考，一屏掌握倒计时、每日保底任务、输入输出比与单科目标参考线。</p>
+      </div>
+      <div class="card">
+        <h2>真题趋势与教辅书架</h2>
+        <p>5 秒整卷快记与分块录分，支持英语阅读正确率与政治/408 真实分值权重，粘贴目录即可建立多轮刷题与艾宾浩斯背诵书架。</p>
+      </div>
+      <div class="card">
+        <h2>去笔迹错题与 A4 留白卷</h2>
+        <p>端侧数学公式细线保护去手写、手指划条遮挡背诵卡、离线 OCR 检索，一键生成防跨页 A4 留白重做卷 PDF 并支持整批回流。</p>
+      </div>
+      <div class="card">
+        <h2>专注配比与二战多周期</h2>
+        <p>正/倒计时全自动防欠计，统计近 7 天各科投入配比与 3:4 战报日签；支持多届次独立归档，二战或换专业切换零串账。</p>
+      </div>
+    </section>
+
+    <footer>© 2026 轻舟考研（jun dai）· 数据纯本机存储，不收集个人信息</footer>
+  </div>
+</body>
+</html>
