@@ -22,7 +22,7 @@
       padding: 32px 18px 64px;
     }
     .container {
-      max-width: 740px;
+      max-width: 760px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
@@ -42,39 +42,42 @@
     h2 { font-size: 17px; font-weight: 700; margin: 24px 0 8px; }
     p, li { font-size: 15px; color: var(--muted); }
     ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); text-decoration: none; font-weight: 600; }
   </style>
 </head>
 <body>
   <main class="container">
     <a class="back" href="./index.html">← 返回轻舟考研主页</a>
     <h1>隐私政策</h1>
-    <p class="meta">生效日期：2026 年 12 月 4 日 · 适用应用：轻舟考研（iOS / iPadOS）</p>
+    <p class="meta">生效与更新日期：2026 年 12 月 17 日 · 适用应用：轻舟考研（iOS 17+ / iPadOS 17+）</p>
 
     <h2>1. 我们不收集您的个人数据</h2>
-    <p>「轻舟考研」是一款纯本地离线优先的考研学习执行工具。我们没有自建账号系统，也不向任何开发者服务器上传、收集、出售或共享您的个人身份信息或学习数据。</p>
+    <p>「轻舟考研」是一款纯本地离线优先的考研学习执行工具。我们没有自建账号系统或业务服务器，也不会向开发者或第三方上传、收集、出售或共享您的个人身份信息或学习数据。</p>
 
-    <h2>2. 数据存储与端侧处理</h2>
+    <h2>2. 数据存储、端侧处理与外部分享边界</h2>
     <ul>
-      <li>您的考研目标、每日任务、真题与教辅记录、错题图片、遮挡背诵卡、A4 导卷 PDF 与专注记录，均仅保存在您本机设备的应用沙盒存储中。</li>
-      <li>错题图像的「公式保护去笔迹」增强以及文字识别（OCR）均完全在设备本地通过系统 CoreImage 与 Vision 框架离线完成，图片不会离开您的设备。</li>
-      <li>卸载应用将清除本机应用沙盒内的数据，请在卸载前妥善导出所需的重做卷 PDF。</li>
+      <li><strong>纯本机存储（无云同步）</strong>：您的考研目标、每日任务、真题与教辅记录、错题图片、遮挡背诵卡、A4 导卷 PDF 与专注记录，均仅保存在您当前设备的应用本地沙盒中，不包含开发者云端同步或整库跨设备导入/导出功能。</li>
+      <li><strong>端侧离线处理</strong>：错题图像对比度增强与文字识别（OCR）均通过系统 CoreImage 与 Apple Vision 在本机离线完成，不会向开发者服务器发送图片或文本。</li>
+      <li><strong>用户主动分享与系统备份边界</strong>：当您主动通过系统分享菜单导出 A4 重做卷 PDF 或保存战报日签海报时，对应文件将交由您选择的接收方或存储位置（请留意战报日签分享预览中是否包含目标院校或自填短句）；此外，取决于您的 iOS 系统设置，应用沙盒数据可能随您的个人系统整机备份保存。</li>
+      <li><strong>卸载与删除</strong>：卸载应用将清除本机应用沙盒内的数据，且不会自动删除您此前主动导出到外部的 PDF 或图片副本；换机或卸载前请务必保留原设备并妥善导出所需 PDF。</li>
     </ul>
 
     <h2>3. 系统权限说明</h2>
     <ul>
-      <li><strong>相机权限</strong>：仅在您主动点击「拍照」或「文档扫描」录入个人错题与教材重点页时调用。</li>
+      <li><strong>相机权限</strong>：仅在您主动点击「拍照」或「文档扫描」录入个人错题与教材重点页时调用；拒绝后仍可从相册选图或粘贴图片。</li>
       <li><strong>相册读取权限</strong>：仅在您主动选择从相册导入错题或教材图片时调用。</li>
       <li><strong>相册添加权限</strong>：仅在您主动点击保存「今日战报日签海报」到系统相册时调用。</li>
     </ul>
 
     <h2>4. 应用内购买</h2>
-    <p>「轻舟考研 Pro」（考研季通行证 1 年非续期 / 上岸永久买断）的所有支付与权益校验均由 Apple App Store（StoreKit 2）直接处理，开发者无法获取您的支付方式或账单信息。</p>
+    <p>「轻舟考研 Pro」（1 年非续期考研季通行证 / 永久买断）的所有支付与权益校验均由 Apple App Store（StoreKit 2）直接处理，开发者无法获取您的支付方式或账单信息。恢复购买仅恢复 Pro 功能权益，不迁移本机数据。</p>
 
     <h2>5. 第三方跟踪与广告</h2>
     <p>本应用不含任何第三方广告 SDK、行为统计 SDK 或跨应用跟踪器（Tracking）。</p>
 
-    <h2>6. 联系我们</h2>
-    <p>如您对本隐私政策有任何疑问，请通过技术支持页联系我们：<a href="https://github.com/initiald0824/qingzhou-kaoyan-site/issues" style="color: var(--primary);">github.com/initiald0824/qingzhou-kaoyan-site/issues</a>。</p>
+    <h2>6. 联系我们与私密反馈</h2>
+    <p>如您对本隐私政策有疑问，或涉及个人数据、购买凭证等私密问题，请发送邮件至 <a href="mailto:initiald0824@163.com">initiald0824@163.com</a>。非敏感功能建议可访问 <a href="./support.html">技术支持页</a>（请勿在公开 GitHub Issues 中上传题图原件、目标院校/姓名截图或订单凭证）。</p>
   </main>
 </body>
 </html>

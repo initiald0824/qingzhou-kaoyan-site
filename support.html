@@ -22,7 +22,7 @@
       padding: 32px 18px 64px;
     }
     .container {
-      max-width: 740px;
+      max-width: 760px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
@@ -38,51 +38,83 @@
       font-weight: 600;
     }
     h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
-    .sub { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+    .sub { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .notice {
+      background: #fff8eb;
+      border: 1px solid #f5d08a;
+      color: #854d0e;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 13.8px;
+      margin-bottom: 24px;
+    }
     .faq { margin-bottom: 20px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
     .faq:last-of-type { border-bottom: none; }
     .faq h2 { font-size: 16px; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
     .faq p { font-size: 14px; color: var(--muted); }
     .contact {
       margin-top: 24px;
-      padding: 16px 18px;
+      padding: 18px 20px;
       border-radius: 14px;
       background: rgba(22, 126, 116, 0.08);
       font-size: 14px;
       color: var(--ink);
     }
     .contact a { color: var(--primary); font-weight: 600; }
+    .warn {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      color: #9a3412;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 12px;
+      font-size: 13.5px;
+    }
   </style>
 </head>
 <body>
   <main class="container">
     <a class="back" href="./index.html">← 返回轻舟考研主页</a>
     <h1>技术支持与常见问题</h1>
-    <p class="sub">轻舟考研（iPhone &amp; iPad）使用帮助与问题反馈</p>
+    <p class="sub">轻舟考研（iPhone &amp; iPad）使用帮助、换机数据说明与问题反馈</p>
 
-    <div class="faq">
-      <h2>1. 换设备或在 iPad 上如何恢复已购 Pro 权益？</h2>
-      <p>请确认当前设备登录了购买时的同一 Apple 账户，进入应用「目标与设置 → 轻舟考研 Pro」，点击「恢复已购项目」即可立即同步恢复权益。两档方案均不自动续费。</p>
+    <div class="notice">
+      <strong>地区上架说明：</strong>轻舟考研已在海外及港澳台等 174 个国家/地区 App Store 上架；<strong>中国大陆区因工信部 App 备案办理中暂未开放下载</strong>。
     </div>
 
     <div class="faq">
-      <h2>2. 如何将导出的 A4 留白重做卷导入平板手写笔记或打印？</h2>
-      <p>在「错题」页点击「导出留白卷」，选择留白空间与纸面底纹（网格 / 横线 / 纯白）并点击「生成 A4 留白重做卷并分享」，通过系统分享菜单直接发送至常用手写笔记应用、Apple「文件」或隔空投送打印。已导出的批次可随时在「导出批次」中免额度重复分享并批量回流重做结果。</p>
+      <h2>1. 换手机、换 iPad 或重装前需要注意什么？（重要：纯本机存储）</h2>
+      <p><strong>当前版本所有备考数据仅保存在您本机设备的应用沙盒中，暂不支持云端同步或整库导入/导出。</strong>在新设备上点击「恢复已购项目」仅恢复 Pro 功能权益，不会同步旧设备上的卡片、教辅或真题记录；已导出的重做卷 PDF 也无法还原回应用内数据库。<strong>换机或抹掉设备前，请务必保留原设备并妥善导出所需 PDF 文件。</strong></p>
     </div>
 
     <div class="faq">
-      <h2>3. 数学错题「公式保护去笔迹」怎么拍效果最好？</h2>
-      <p>建议在光线均匀处使用「文档扫描」拍摄纸质习题，系统会自动裁边拉直并在端侧弱化彩笔/手写痕迹同时保护细小上下标与分式线条；您也可以在预览区随时点击「对比原图」或「无损回退原图」。</p>
+      <h2>2. 如何恢复已购 Pro 权益？免费版额度是多少？</h2>
+      <p>请确认当前设备登录了购买时的同一 Apple 账户，进入「目标与设置 → 轻舟考研 Pro」点击「恢复已购项目」即可恢复权限（1 年非续期通行证与永久买断均不自动续费）。免费版包含：每周期最多 15 张错题/背诵卡、3 次可比历年真题整卷录分（模拟卷与普通分块不占整卷额度）、每台设备共 1 份无水印 A4 留白重做卷 PDF（单份 1–5 题）。</p>
     </div>
 
     <div class="faq">
-      <h2>4. 支持二战或换报考专业吗？</h2>
-      <p>支持。前往「目标与设置 → 多周期与二战归档」即可开启全新备考周期（支持四科制、三单元制 306 西综等、两科管理类联考），各周期的任务、真题、教辅、错题与专注数据完全隔离，随时可切回查阅往年记录。</p>
+      <h2>3. 导出 A4 留白重做卷的计次规则与重复分享条件是什么？</h2>
+      <p>在「错题」页选择留白空间与底纹后生成 PDF，通过系统分享菜单发送至手写笔记应用、Apple「文件」或隔空投送打印。PDF 成功写入并建立导出批次即消耗 1 次额度（生成前取消或生成失败不扣次；生成后取消系统分享仍计次；删除批次不退还已用次数）。只要导出批次文件仍完好保存在本机，即可在「导出批次」中免额度再次分享并逐题回流重做结果。</p>
+    </div>
+
+    <div class="faq">
+      <h2>4. 纸质错题「图片增强与遮挡重做」怎样使用效果最好？</h2>
+      <p>建议在光线均匀处使用「文档扫描」拍摄纸质题目；端侧增强处理可提亮纸底并减弱部分彩笔标记同时尽量保护公式细线，但对彩色印刷底色会有影响，黑笔手写答案请直接通过手动划条遮挡覆盖。您随时可在编辑区对比原图或无损回退原图。</p>
+    </div>
+
+    <div class="faq">
+      <h2>5. 支持二战或换报考专业吗？能否修改科目满分？</h2>
+      <p>支持。前往「目标与设置 → 多周期与二战归档」可创建新的备考周期（支持四科制、三单元制 306 西综等、两科管理类联考），不同周期的任务、真题、教辅、错题与专注记录彼此隔离；切回历史周期后可查阅并继续编辑。科目设置页支持修改科目名称、目标分与参考线，总分制式按考制固定，如需调整分值练习可在分块练习中自定义分值。</p>
     </div>
 
     <div class="contact">
-      <strong>问题反馈与功能建议：</strong><br />
-      欢迎前往反馈页提交 Issue：<a href="https://github.com/initiald0824/qingzhou-kaoyan-site/issues" target="_blank" rel="noopener">github.com/initiald0824/qingzhou-kaoyan-site/issues</a>（通常会在 24 小时内回复）。
+      <strong>私密支持邮箱（推荐）：</strong><br />
+      涉及账号、购买凭证、隐私或学习数据问题，请发送邮件至 <a href="mailto:initiald0824@163.com">initiald0824@163.com</a>（建议附上应用版本、iOS 版本与复现步骤，通常 24–48 小时内回复）。<br /><br />
+      <strong>公开功能建议：</strong><br />
+      非敏感的功能建议也可提交至 <a href="https://github.com/initiald0824/qingzhou-kaoyan-site/issues" target="_blank" rel="noopener">GitHub Issues</a>。
+      <div class="warn">
+        <strong>隐私安全提醒：</strong>GitHub Issues 为公开可见页面，<strong>切勿</strong>在公开工单中上传题图原件、包含个人姓名或目标院校的截图、订单凭证或任何个人隐私信息。涉及个人数据或付费问题请务必使用上方私密邮箱联系。
+      </div>
     </div>
   </main>
 </body>

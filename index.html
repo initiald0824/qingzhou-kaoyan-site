@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>轻舟考研 — 纸质书与平板 PDF 的外挂考研执行工作台</title>
+  <title>轻舟考研 — 纸质真题记录与遮挡重做备考工作台</title>
+  <meta name="description" content="面向 iPhone 与 iPad 的纯本地离线考研备考执行工作台：每日保底任务、历年真题录分趋势、多轮教辅书架、纸质错题划条遮挡与 A4 留白重做卷 PDF 导出回流。" />
   <style>
     :root {
       --bg: #f4f6f5;
@@ -11,6 +12,7 @@
       --ink: #111b19;
       --muted: #516460;
       --primary: #167e74;
+      --primary-soft: rgba(22, 126, 116, 0.09);
       --hero-start: #124844;
       --hero-end: #1d756d;
       --border: rgba(17, 27, 25, 0.08);
@@ -20,17 +22,17 @@
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.7;
+      line-height: 1.72;
       padding: 28px 18px 64px;
     }
-    .wrap { max-width: 820px; margin: 0 auto; }
+    .wrap { max-width: 860px; margin: 0 auto; }
     .hero {
       background: linear-gradient(135deg, var(--hero-start), var(--hero-end));
       color: #fff;
       border-radius: 26px;
       padding: 40px 32px;
       box-shadow: 0 16px 36px rgba(18, 72, 68, 0.18);
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
     .badge {
       display: inline-block;
@@ -42,10 +44,20 @@
       margin-bottom: 14px;
     }
     h1 { font-size: 32px; font-weight: 800; margin-bottom: 10px; }
-    .hero p { font-size: 16px; opacity: 0.9; max-width: 620px; }
+    .hero p { font-size: 16px; opacity: 0.92; max-width: 680px; }
+    .avail-banner {
+      background: #fff8eb;
+      border: 1px solid #f5d08a;
+      color: #854d0e;
+      border-radius: 16px;
+      padding: 14px 18px;
+      font-size: 13.8px;
+      margin-bottom: 22px;
+    }
+    .avail-banner strong { color: #713f12; }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 16px;
       margin-bottom: 24px;
     }
@@ -57,11 +69,37 @@
     }
     .card h2 { font-size: 17px; font-weight: 700; margin-bottom: 8px; color: var(--primary); }
     .card p { font-size: 14px; color: var(--muted); }
+    .quota-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .quota-box h2 { font-size: 19px; color: var(--primary); margin-bottom: 12px; }
+    .quota-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .quota-col {
+      background: #f8faf9;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .quota-col.pro {
+      background: var(--primary-soft);
+      border-color: rgba(22, 126, 116, 0.28);
+    }
+    .quota-col h3 { font-size: 15.5px; margin-bottom: 8px; color: var(--ink); }
+    .quota-col ul { padding-left: 18px; font-size: 13.8px; color: var(--muted); }
+    .quota-col li { margin-bottom: 5px; }
     .links {
       display: flex;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
-      margin-top: 20px;
+      margin-top: 22px;
     }
     .btn {
       display: inline-block;
@@ -74,46 +112,85 @@
       font-size: 14px;
       border: 1px solid var(--border);
     }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
     footer {
       text-align: center;
       margin-top: 32px;
       font-size: 13px;
       color: var(--muted);
+      line-height: 1.8;
     }
+    footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <section class="hero">
-      <div class="badge">iPhone &amp; iPad 原生 · 纯本地离线 · 不自动续费</div>
+      <div class="badge">iPhone &amp; iPad（iOS 17+）原生 · 纯本地离线 · 不自动续费</div>
       <h1>轻舟考研</h1>
-      <p>专为纸质教辅与平板 PDF 打造的考研外挂执行工作台：把每日保底任务、历年真题趋势、多轮教辅刷题背诵、公式保护去笔迹错题重做卷、专注配比复盘，收束在一处克制安静的工作台里。</p>
+      <p>专为考研复习打造的纸质真题记录与遮挡重做工作台：把每日保底任务、历年真题录分趋势、多轮教辅刷题背诵、手动划条遮挡与 A4 留白重做卷 PDF 导出回流、专注配比复盘，收束在一处克制安静的本地工作台里。</p>
       <div class="links">
-        <a class="btn" href="./support.html">技术支持与常见问题</a>
-        <a class="btn" href="./privacy.html">隐私政策</a>
+        <a class="btn" href="https://apps.apple.com/app/id6842951096" target="_blank" rel="noopener">海外及港澳台 App Store 下载</a>
+        <a class="btn btn-ghost" href="./support.html">技术支持与常见问题</a>
+        <a class="btn btn-ghost" href="./privacy.html">隐私政策</a>
       </div>
     </section>
+
+    <div class="avail-banner">
+      <strong>地区上架状态说明：</strong>「轻舟考研」当前已在海外及中国香港、澳门、台湾等 174 个国家/地区 App Store 上架开放下载；<strong>中国大陆区 App Store 因工信部 App 备案办理中暂未开放下载</strong>，待备案号生效并同步后开放。
+    </div>
 
     <section class="grid">
       <div class="card">
-        <h2>今日保底与目标线</h2>
-        <p>适配四科制、三单元制（306 西综等）与两科管理类联考，一屏掌握倒计时、每日保底任务、输入输出比与单科目标参考线。</p>
+        <h2>今日保底与单科目标线</h2>
+        <p>适配四科制、三单元制（306 西综等）与两科管理类联考，一屏掌握倒计时、每日保底任务、输入输出比与单科参考线；支持修改科目名称、目标分与参考线（总分制式按对应考制固定，分块练习支持自定义分值）。</p>
       </div>
       <div class="card">
-        <h2>真题趋势与教辅书架</h2>
-        <p>5 秒整卷快记与分块录分，支持英语阅读正确率与政治/408 真实分值权重，粘贴目录即可建立多轮刷题与艾宾浩斯背诵书架。</p>
+        <h2>纸质真题趋势与教辅书架</h2>
+        <p>支持纸质真题整卷快记与分块录分，涵盖英语阅读正确率与政治/408 真实分值权重，粘贴目录即可建立多轮刷题与艾宾浩斯背诵书架。</p>
       </div>
       <div class="card">
-        <h2>去笔迹错题与 A4 留白卷</h2>
-        <p>端侧数学公式细线保护去手写、手指划条遮挡背诵卡、离线 OCR 检索，一键生成防跨页 A4 留白重做卷 PDF 并支持整批回流。</p>
+        <h2>纸质错题遮挡与 A4 留白重做卷</h2>
+        <p>支持拍照/扫描、手动划条遮挡背诵与离线 OCR 检索；端侧增强可减弱部分彩笔痕迹（可能影响彩色印刷区域，黑笔手写请使用手动划条遮挡，随时可对比或回退原图），支持导出防跨页 A4 留白重做卷 PDF 并整批逐题回流。</p>
       </div>
       <div class="card">
-        <h2>专注配比与二战多周期</h2>
-        <p>正/倒计时全自动防欠计，统计近 7 天各科投入配比与 3:4 战报日签；支持多届次独立归档，二战或换专业切换零串账。</p>
+        <h2>专注配比与多届次周期管理</h2>
+        <p>正/倒计时自动记录学习时长，统计近 7 天各科投入配比与 3:4 战报日签；支持创建多个独立备考周期隔离不同届次或跨考数据，切换历史周期后可查阅并继续编辑。</p>
       </div>
     </section>
 
-    <footer>© 2026 轻舟考研（jun dai）· 数据纯本机存储，不收集个人信息</footer>
+    <section class="quota-box">
+      <h2>免费额度与 Pro 权益说明（透明边界 · 均不自动续费）</h2>
+      <div class="quota-grid">
+        <div class="quota-col">
+          <h3>免费版（永久免费体验）</h3>
+          <ul>
+            <li>每个备考周期最多保存 <strong>15 张</strong>错题/背诵卡片</li>
+            <li>每个备考周期 <strong>3 次</strong>可比历年真题整卷录分（模拟卷与普通分块练习不占整卷额度）</li>
+            <li>每台设备共 <strong>1 份</strong>无水印 A4 留白重做卷 PDF 导出（单份 1–5 题）</li>
+            <li>完整包含每日保底任务、自定义教辅书架与专注计时配比</li>
+          </ul>
+        </div>
+        <div class="quota-col pro">
+          <h3>轻舟考研 Pro（1 年非续期通行证 / 永久买断）</h3>
+          <ul>
+            <li>解锁<strong>无限数量</strong>错题与遮挡背诵卡片</li>
+            <li>解锁<strong>无限次</strong>历年真题整卷录分与趋势对比</li>
+            <li>解锁<strong>无限次</strong>无水印 A4 留白重做卷 PDF 导出与逐题回流</li>
+            <li>两档方案均<strong>不自动续费</strong>，实际币种与金额以所在地区 App Store 页面为准</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 轻舟考研 · 纯本机存储，无云端账号，不收集个人信息<br />
+      私密支持邮箱：<a href="mailto:initiald0824@163.com">initiald0824@163.com</a> · <a href="./support.html">技术支持与换机说明</a> · <a href="./privacy.html">隐私政策</a>
+    </footer>
   </div>
 </body>
 </html>
